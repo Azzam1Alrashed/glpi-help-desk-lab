@@ -75,7 +75,6 @@ Users `layla.tariq` (Self-Service profile, opens tickets) and `faisal.ali` (Tech
 
 Test tickets were opened by the employee account and handled by the technician account: category, urgency and impact set, assigned to a technician, and closed with a solution.
 
-![Ticket with SLA](07-ticket-sla.png)
 
 ![Solved ticket](08-ticket-solved.png)
 
